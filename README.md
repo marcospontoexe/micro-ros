@@ -55,7 +55,7 @@ O MicroROS aborda esse desafio adaptando a arquitetura e o modelo de comunicaç�
 
 A imagem abaixo mostra a arquitetura do framework:
 
-![U1_U2_micro-ROS_architecture.png](https://github.com/marcospontoexe/micro-ros/blob/main/imagens/U1_U2_micro-ROS_architecture.png).
+![U1_U2_micro-ROS_architecture.png](https://github.com/marcospontoexe/micro-ros/blob/main/imagens/U1_U2_micro-ROS_architecture.png)
 
 Sabemos que há muitas caixas, então vamos ver se conseguimos decompor o diagrama.
 
