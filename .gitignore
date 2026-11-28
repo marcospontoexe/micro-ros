@@ -1,0 +1,11 @@
+# Credenciais do Wi-Fi e IP do agente (cada exemplo traz um secrets.example.h para copiar)
+secrets.h
+
+# Saídas de compilação: PlatformIO, arduino-cli e colcon
+.pio/
+build/
+install/
+log/
+
+# Python
+__pycache__/
